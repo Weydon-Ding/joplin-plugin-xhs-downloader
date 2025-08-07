@@ -1,0 +1,16 @@
+{
+	"manifest_version": 1,
+	"id": "com.weydon-ding.xhs-downloader",
+	"app_min_version": "3.3",
+	"version": "1.0.0",
+	"name": "xhs-downloader",
+	"description": "基于XHS-Downloader项目实现的插件，可以将小红书笔记导入joplin",
+	"author": "Weydon-Ding",
+	"homepage_url": "",
+	"repository_url": "https://github.com/Weydon-Ding/joplin-plugin-xhs-downloader",
+	"keywords": [],
+	"categories": [],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
